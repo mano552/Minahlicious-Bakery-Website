@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="80" viewBox="0 0 260 80">
+
+  <rect width="260" height="80" rx="18" fill="#FFF8F2"></rect>
+
+  <circle cx="42" cy="40" r="22" fill="#D66B63"></circle>
+
+  <path d="M42 18
+           C35 28 34 37 42 45
+           C50 37 49 28 42 18Z" fill="#FAD4D8"></path>
+
+  <rect x="33" y="44" width="18" height="10" rx="3" fill="#F7E6C4"></rect>
+
+  <text x="75" y="48" font-size="26" font-family="Playfair Display" fill="#4A2C2A" font-weight="700">
+
+      Minahlicious
+
+  </text>
+
+</svg>

@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Minahlicious | Premium Cake Store</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+    <div class="container">
+
+        <!-- Logo -->
+
+        <a href="#" class="logo">
+            <img src="images/logo.svg" alt="Minahlicious Logo">
+        </a>
+
+        <!-- Navigation -->
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#cakes">Cakes</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#reviews">Reviews</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+
+            </ul>
+
+        </nav>
+
+        <!-- Right Side -->
+
+        <div class="nav-right">
+
+            <div class="cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </div>
+
+            <a href="#" class="btn">
+                Order Now
+            </a>
+
+            <button id="theme-toggle">
+                🌙
+            </button>
+
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+    <!--================ HERO ================-->
+
+    <main>
+
+
+        <section class="hero"
+            id="home">
+
+            <div class="container hero-container">
+
+                <!-- Left -->
+
+                <div class="hero-content">
+
+                    <span class="subtitle">
+
+                        Fresh • Sweet • Delicious
+
+                    </span>
+
+                    <h1>
+
+                        Crafting Sweet Memories,
+                        One Cake at a Time.
+
+                    </h1>
+
+                    <p>
+
+                        Welcome to
+                        <strong>Minahlicious</strong>,
+                        where every cake is handcrafted
+                        with premium ingredients,
+                        creativity, and lots of love.
+
+                        From birthdays to weddings,
+                        we bake happiness for every celebration.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="btn">
+
+                            Order Cake
+
+                        </button>
+
+                        <button class="btn-outline">
+
+                            View Menu
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="hero-image">
+
+                    <img src="images/hero-cake.png"
+                        alt="Premium Cake">
+
+                </div>
+
+            </div>
+            
+
+        </section>
+       <!--================ GALLERY ================-->
+
+<section class="gallery" id="gallery">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Sweet Moments</span>
+
+            <h2>Our Gallery</h2>
+
+            <p>
+                Take a look at our handcrafted cakes made with love
+                and premium ingredients.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="images/cake1.jpg" alt="Chocolate Cake">
+
+            <img src="images/cake2.jpg" alt="Strawberry Cake">
+
+            <img src="images/cake3.jpg" alt="Red Velvet Cake">
+
+            <img src="images/cake4.jpg" alt="Wedding Cake">
+
+            <img src="images/cake5.jpg" alt="Cupcakes">
+
+            <img src="images/cake6.jpg" alt="Donuts">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+    <img id="lightbox-img" alt="Gallery Image">
+
+</div>
+
+                <!--================ FEATURED CAKES ================-->
+
+        <div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search your favorite cake...">
+
+        </div>        
+
+        <section class="featured-cakes" id="cakes">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Our Signature Collection</span>
+
+                    <h2>Featured Cakes</h2>
+
+                    <p>
+                        Freshly baked every day using premium ingredients and handcrafted with love.
+                    </p>
+
+                </div>
+
+                <div class="cakes-grid">
+
+                    <article class="cake-card">
+
+                        <img src="images/cake1.jpg"
+                            alt="Chocolate Truffle Cake">
+
+                        <div class="cake-content">
+
+                            <h3>Chocolate Truffle</h3>
+
+                            <p>
+                                Rich chocolate sponge layered with silky chocolate ganache.
+                            </p>
+
+                            <div class="cake-info">
+
+                                <span class="price">
+                                    Rs. 3,500
+                                </span>
+
+                                <span class="rating">
+                                    ⭐⭐⭐⭐⭐
+                                </span>
+
+                            </div>
+
+                            <button class="btn">
+                                Order Now
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="cake-card">
+
+                        <img src="images/cake2.jpg"
+                            alt="Red Velvet Cake">
+
+                        <div class="cake-content">
+
+                            <h3>Red Velvet</h3>
+
+                            <p>
+                                Soft red velvet sponge with delicious cream cheese frosting.
+                            </p>
+
+                            <div class="cake-info">
+
+                                <span class="price">
+                                    Rs. 4,000
+                                </span>
+
+                                <span class="rating">
+                                    ⭐⭐⭐⭐⭐
+                                </span>
+
+                            </div>
+
+                            <button class="btn">
+                                Order Now
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="cake-card">
+
+                        <img src="images/black-forest.jpg"
+                            alt="Black Forest Cake">
+
+                        <div class="cake-content">
+
+                            <h3>Black Forest</h3>
+
+                            <p>
+                                Chocolate sponge, whipped cream and juicy cherries.
+                            </p>
+
+                            <div class="cake-info">
+
+                                <span class="price">
+                                    Rs. 3,200
+                                </span>
+
+                                <span class="rating">
+                                    ⭐⭐⭐⭐⭐
+                                </span>
+
+                            </div>
+
+                            <button class="btn">
+                                Order Now
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="cake-card">
+
+                        <img src="images/cake3.jpg"
+                            alt="Strawberry Cake">
+
+                        <div class="cake-content">
+
+                            <h3>Strawberry Delight</h3>
+
+                            <p>
+                                Fresh strawberries with fluffy vanilla sponge and cream.
+                            </p>
+
+                            <div class="cake-info">
+
+                                <span class="price">
+                                    Rs. 3,700
+                                </span>
+
+                                <span class="rating">
+                                    ⭐⭐⭐⭐⭐
+                                </span>
+
+                            </div>
+
+                            <button class="btn">
+                                Order Now
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--================ WHY CHOOSE US ================-->
+
+        <section class="why-us" id="about">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Why Choose Us</span>
+
+                    <h2>Sweetness You Can Trust</h2>
+
+                </div>
+
+                <div class="why-grid">
+
+                    <article class="why-card">
+
+                        <i class="fa-solid fa-seedling"></i>
+
+                        <h3>Fresh Ingredients</h3>
+
+                        <p>
+                            Every cake is prepared daily using premium quality ingredients.
+                        </p>
+
+                    </article>
+
+                    <article class="why-card">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <h3>Fast Delivery</h3>
+
+                        <p>
+                            Safe and timely delivery for birthdays, weddings and every celebration.
+                        </p>
+
+                    </article>
+
+                    <article class="why-card">
+
+                        <i class="fa-solid fa-cake-candles"></i>
+
+                        <h3>Custom Designs</h3>
+
+                        <p>
+                            Personalized cakes made exactly the way you imagine them.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--================ OUR MENU ================-->
+
+        <section class="menu-section" id="menu">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Our Menu</span>
+
+                    <h2>Freshly Baked Every Day</h2>
+
+                </div>
+
+                <div class="menu-grid">
+
+                    <div class="menu-item">
+                        <img src="images/birthday-cake.jpg" alt="Birthday Cake">
+                        <h3>Birthday Cakes</h3>
+                        <p>Beautiful custom birthday cakes for every celebration.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="images/wedding-cake.jpg" alt="Wedding Cake">
+                        <h3>Wedding Cakes</h3>
+                        <p>Elegant wedding cakes crafted with love.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="images/cupcakes.jpg" alt="Cupcakes">
+                        <h3>Cupcakes</h3>
+                        <p>Fresh cupcakes with delicious creamy frosting.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="images/donuts.jpg" alt="Donuts">
+                        <h3>Donuts</h3>
+                        <p>Soft and fluffy donuts with premium toppings.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="images/cookies.jpg" alt="Cookies">
+                        <h3>Cookies</h3>
+                        <p>Freshly baked crunchy cookies every day.</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="images/brownies.jpg" alt="Brownies">
+                        <h3>Brownies</h3>
+                        <p>Rich chocolate brownies with a fudgy texture.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--================ SPECIAL OFFER ================-->
+
+        <section class="offer">
+
+            <div class="container offer-container">
+
+                <div class="offer-content">
+
+                    <span>Weekend Special</span>
+
+                    <h2>
+
+                        Get 25% OFF
+
+                    </h2>
+
+                    <p>
+
+                        Celebrate your sweetest moments with
+                        handcrafted cakes from Minahlicious.
+
+                        Offer valid till Sunday.
+
+                    </p>
+
+                    <button class="btn">
+
+                        Shop Now
+
+                    </button>
+
+                </div>
+
+                <div class="offer-image">
+
+                    <img src="images/offer-cake.png"
+                        alt="Special Cake Offer">
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!--================ TESTIMONIALS ================-->
+
+        <section class="testimonials" id="reviews">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Happy Customers</span>
+
+                    <h2>What Our Customers Say</h2>
+
+                    <p>
+                        Thousands of happy customers trust Minahlicious
+                        for their special celebrations.
+                    </p>
+
+                </div>
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+
+                        <img src="images/customer1.jpg"
+                            alt="Sarah Ahmed">
+
+                        <h3>Sarah Ahmed</h3>
+
+                        <div class="stars">
+                            ⭐⭐⭐⭐⭐
+                        </div>
+
+                        <p>
+
+                            "The chocolate truffle cake was absolutely
+                            delicious. Beautiful presentation and
+                            amazing taste!"
+
+                        </p>
+
+                    </article>
+
+                    <article class="testimonial-card">
+
+                        <img src="images/customer2.jpg"
+                            alt="Ayesha Khan">
+
+                        <h3>Ayesha Khan</h3>
+
+                        <div class="stars">
+                            ⭐⭐⭐⭐⭐
+                        </div>
+
+                        <p>
+
+                            "I ordered my wedding cake from
+                            Minahlicious and everyone loved it.
+                            Highly recommended."
+
+                        </p>
+
+                    </article>
+
+                    <article class="testimonial-card">
+
+                        <img src="images/customer3.jpg"
+                            alt="Ali Raza">
+
+                        <h3>Ali Raza</h3>
+
+                        <div class="stars">
+                            ⭐⭐⭐⭐⭐
+                        </div>
+
+                        <p>
+
+                            "Fast delivery, fresh ingredients,
+                            and outstanding customer service."
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!--================ CONTACT ================-->
+
+        <section class="contact" id="contact">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>Contact Us</span>
+
+                    <h2>Let's Bake Something Sweet Together</h2>
+
+                </div>
+
+                <div class="contact-container">
+
+                    <!-- Contact Information -->
+
+                    <div class="contact-info">
+
+                        <h3>Visit Our Bakery</h3>
+
+                        <p>
+
+                            We would love to make your celebrations
+                            sweeter with our handcrafted cakes.
+
+                        </p>
+
+                        <div class="info">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <span>Lahore, Pakistan</span>
+
+                        </div>
+
+                        <div class="info">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <span>+92 300 1234567</span>
+
+                        </div>
+
+                        <div class="info">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <span>hello@minahlicious.com</span>
+
+                        </div>
+
+                        <div class="info">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            <span>
+
+                                Mon - Sun
+
+                                9:00 AM - 10:00 PM
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contact Form -->
+
+                    <form class="contact-form">
+
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            required>
+
+                        <input
+                            type="email"
+                            placeholder="Email Address"
+                            required>
+
+                        <input
+                            type="tel"
+                            placeholder="Phone Number">
+
+                        <textarea
+                            rows="6"
+                            placeholder="Write your message..."></textarea>
+
+                        <button
+                            type="submit"
+                            class="btn">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!--================ FOOTER ================-->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <h2>
+
+                    🍰 Minahlicious
+
+                </h2>
+
+                <p>
+
+                    Crafting Sweet Memories,
+                    One Cake at a Time.
+
+                    Every cake is baked with
+                    passion, premium ingredients,
+                    and lots of love.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#cakes">
+                            Cakes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#menu">
+                            Menu
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>
+
+                    Follow Us
+
+                </h3>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-pinterest"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Minahlicious.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
